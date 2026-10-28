@@ -8,6 +8,7 @@ data/
 *.sqlite3
 *.db
 tailscale-serve.json
+.runtime/
 
 # Editor and OS files
 .DS_Store
